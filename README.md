@@ -918,6 +918,10 @@ A: Yes, to PDF, Excel, CSV, JSON, and XML formats via the Report Panel.
 **Build**: Production
 
 ---
+## Documentation
+For detailed documentation, visit [the website](https://giovyangy.github.io/Hotel-Booking-System/index.html). 
+
+---
 ## 📞 Contact
 Developer Giovanni Angileri
 
